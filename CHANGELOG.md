@@ -6,6 +6,23 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [0.1.0-preview.1.0.0] — 2026-12-17
+
+### Breaking Changes
+
+- **Series JSON now includes `Color`** — `DiagramSeriesRelationalModelConverter`
+  writes and reads a `Color` property (a `#RRGGBB` hex string) right after
+  `Source`. Requires `Pure.Diagram.RelationalModel.Abstractions`
+  `0.1.0-preview.3.0.0`, where `IDiagramSeriesRelationalModel` gained
+  `IString Color`.
+
+### Changed
+
+- Updated `Pure.Diagram.RelationalModel.Abstractions` to
+  `0.1.0-preview.3.0.0`.
+
+---
+
 ## [0.1.0-preview.0.2.0] — 2026-11-11
 
 ### Added
