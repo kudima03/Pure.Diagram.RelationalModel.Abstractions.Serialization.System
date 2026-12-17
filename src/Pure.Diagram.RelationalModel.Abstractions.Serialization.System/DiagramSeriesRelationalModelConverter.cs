@@ -8,20 +8,22 @@ namespace Pure.Diagram.RelationalModel.Abstractions.Serialization.System;
 internal sealed record DiagramSeriesRelationalModel : IDiagramSeriesRelationalModel
 {
     public DiagramSeriesRelationalModel(IDiagramSeriesRelationalModel model)
-        : this(model.Id, model.DiagramId, model.Label, model.Source) { }
+        : this(model.Id, model.DiagramId, model.Label, model.Source, model.Color) { }
 
     [JsonConstructor]
     public DiagramSeriesRelationalModel(
         IGuid id,
         IGuid diagramId,
         IString label,
-        IString source
+        IString source,
+        IString color
     )
     {
         Id = id;
         DiagramId = diagramId;
         Label = label;
         Source = source;
+        Color = color;
     }
 
     public IGuid Id { get; }
@@ -31,6 +33,8 @@ internal sealed record DiagramSeriesRelationalModel : IDiagramSeriesRelationalMo
     public IString Label { get; }
 
     public IString Source { get; }
+
+    public IString Color { get; }
 }
 
 public sealed class DiagramSeriesRelationalModelConverter
